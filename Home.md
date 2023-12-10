@@ -12,6 +12,7 @@ stoken offers the following interfaces:
 ### Downloading stoken
 
 New release tarballs (stoken ≥ 0.93) are available from the [GitHub Tags page](https://github.com/stoken-dev/stoken/tags), and older release tarballs (stoken ≤ 0.92) are available from the [SourceForge download page](https://sourceforge.net/projects/stoken/files/). The head of tree is hosted at [GitHub](https://github.com/cernekee/stoken). Please submit improvements through the [Pull Request](https://github.com/stoken-dev/stoken/pulls) interface.
+
 stoken is available in [Debian Jessie+](https://packages.debian.org/testing/stoken), [Ubuntu 13.10+](http://packages.ubuntu.com/saucy/stoken), and [Fedora 19+](https://apps.fedoraproject.org/packages/stoken).
 
 Newer (but experimental) Ubuntu packages are often available from [my PPA](https://launchpad.net/~cernekee/+archive/ppa). Sample usage:
